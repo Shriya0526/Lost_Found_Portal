@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI';
+  background: radial-gradient(circle at top, #0f0c29, #302b63, #000);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* 🌌 particles */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* 🧊 glass effect */
+.card {
+  background: rgba(255,255,255,0.07);
+  backdrop-filter: blur(15px);
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #a855f7;
+}
+
+/* 🔥 neon purple buttons */
+.btn-primary {
+  background: linear-gradient(45deg, #9333ea, #7e22ce);
+  border: none;
+}
+
+.btn-success {
+  background: linear-gradient(45deg, #a855f7, #6d28d9);
+  border: none;
+}
+
+/* inputs */
+input, textarea, select {
+  background: rgba(255,255,255,0.08) !important;
+  color: white !important;
+  border: 1px solid #a855f7 !important;
+}
+
+input::placeholder {
+  color: #bbb;
+}
+
+/* navbar */
+.navbar {
+  background: rgba(0,0,0,0.6) !important;
+  backdrop-filter: blur(12px);
+}
+
+/* glow text */
+h1, h2, h3, h4 {
+  text-shadow: 0 0 12px #a855f7;
+}
+
+/* 🔥 hover glow */
+.btn:hover {
+  box-shadow: 0 0 15px #a855f7;
+}
+
+/* 🎯 3D cards */
+.option-card {
+  transform-style: preserve-3d;
+  transition: 0.4s;
+}
+
+.option-card:hover {
+  transform: rotateY(10deg) scale(1.05);
+  box-shadow: 0 0 30px #a855f7;
+}
+
+/* 📸 drag-drop */
+#dropZone {
+  border: 2px dashed #a855f7;
+  transition: 0.3s;
+}
+
+#dropZone:hover {
+  background: rgba(168,85,247,0.1);
+  box-shadow: 0 0 20px #a855f7;
+}
+
+/* ✨ animations */
+.fade-in {
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(20px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+/* 💫 pulse */
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 5px #a855f7; }
+  50% { box-shadow: 0 0 25px #a855f7; }
+  100% { box-shadow: 0 0 5px #a855f7; }
+}
